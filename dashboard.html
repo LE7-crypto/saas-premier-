@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Personnel | ClipFranceIA</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        .dashboard-container {
+            max-width: 1000px;
+            margin: 100px auto;
+            padding: 2rem;
+            min-height: 70vh;
+        }
+
+        .dashboard-header {
+            margin-bottom: 3rem;
+        }
+
+        .dashboard-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2.5rem;
+            backdrop-filter: blur(10px);
+            margin-bottom: 2rem;
+        }
+
+        .dashboard-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+        }
+
+        .subscription-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .plan-details p {
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .plan-details strong {
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+
+        .danger-btn {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            cursor: pointer;
+        }
+
+        .danger-btn:hover {
+            background: rgba(239, 68, 68, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .modal-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .modal-actions button {
+            flex: 1;
+            min-width: 200px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">⚡</span>
+            ClipFrance<span class="gradient-text">IA</span>
+        </div>
+        <a href="index.html" class="cta-btn outline-btn small-btn" id="logout-btn">Déconnexion</a>
+    </nav>
+
+    <main class="dashboard-container fade-in visible">
+        <div class="dashboard-header">
+            <h2>Bienvenue <span id="user-full-name" class="gradient-text">Créateur</span> dans votre Espace Personnel</h2>
+            <p class="subtitle">Gérez vos vidéos, vos crédits et votre abonnement en toute simplicité.</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Mon Abonnement</h3>
+            <div class="subscription-info">
+                <div class="plan-details" id="plan-details">
+                    <p>Forfait actuel : <strong id="user-plan-title">Pass VIP Annuel (199,99€ / an)</strong> <span
+                            class="badge-discount" id="plan-status-badge" style="margin-left: 8px;">Minutes
+                            Illimitées</span></p>
+                    <p id="renewal-date">Prochain renouvellement : 5 Août 2027</p>
+                    <p id="minutes-info">Minutes restantes : <strong style="color: #10b981;">ILLIMITÉES</strong> 🔥</p>
+                </div>
+                <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+                    <a href="index.html#pricing" class="cta-btn outline-btn small-btn" id="upgrade-plan-btn">Changer
+                        d'offre</a>
+                    <button class="cta-btn danger-btn small-btn" id="cancel-sub-btn">Résilier mon abonnement</button>
+                </div>
+            </div>
+            <div id="cancel-success-msg" class="success-message hidden"
+                style="text-align: left; margin-top: 1.5rem; padding: 0;">
+                <p style="color: #10b981; font-weight: bold;">✓ Votre abonnement a été résilié avec succès. Vous
+                    conservez vos avantages jusqu'à la fin de la période facturée.</p>
+            </div>
+        </div>
+
+        <!-- Studio de Génération d'Extraits IA -->
+        <div class="dashboard-card studio-card">
+            <h3>⚡ Studio de Génération IA</h3>
+            <p class="subtitle" style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+                Transformez une vidéo YouTube ou un fichier en extraits viraux prêts pour TikTok, Reels et Shorts.
+            </p>
+
+            <div class="studio-box">
+                <div class="tab-btn-group">
+                    <button class="tab-btn active" id="tab-yt">Lien YouTube</button>
+                    <button class="tab-btn" id="tab-file">Fichier Vidéo</button>
+                </div>
+
+                <div id="input-yt-box" class="option-group" style="margin-bottom: 1.5rem;">
+                    <label for="yt-url-input">URL de la vidéo YouTube :</label>
+                    <input type="url" id="yt-url-input" class="text-input"
+                        placeholder="https://www.youtube.com/watch?v=..."
+                        value="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                </div>
+
+                <div id="input-file-box" class="option-group hidden" style="margin-bottom: 1.5rem;">
+                    <label>Déposez votre fichier vidéo (MP4, MOV) :</label>
+                    <input type="file" id="video-file-input" accept="video/*" class="text-input">
+                </div>
+
+                <div class="studio-options">
+                    <div class="option-group">
+                        <label for="format-select">Format d'export :</label>
+                        <select id="format-select" class="select-input">
+                            <option value="9:16">📱 Vertical 9:16 (TikTok, Reels, Shorts)</option>
+                            <option value="1:1">📸 Carré 1:1 (Instagram Feed)</option>
+                            <option value="16:9">💻 Horizontal 16:9 (YouTube)</option>
+                        </select>
+                    </div>
+
+                    <div class="option-group">
+                        <label for="subtitle-style-select">Style de Sous-titres :</label>
+                        <select id="subtitle-style-select" class="select-input">
+                            <option value="hormozi">🔥 Alex Hormozi (Jaune/Blanc)</option>
+                            <option value="neon">⚡ Néon Cyberpunk (Bleu/Rose)</option>
+                            <option value="minimal">✨ Minimaliste Blanc (Épuré)</option>
+                        </select>
+                    </div>
+
+                    <div class="option-group">
+                        <label for="duration-select">Durée des extraits :</label>
+                        <select id="duration-select" class="select-input">
+                            <option value="auto">🧠 Automatique (Score Viral max)</option>
+                            <option value="15-30">⚡ Court (15-30 secondes)</option>
+                            <option value="30-60">🎬 Moyen (30-60 secondes)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button class="cta-btn primary-btn" id="generate-clips-btn" style="width: 100%; margin-top: 1rem;">
+                    ⚡ Générer mes clips viraux avec l'IA
+                </button>
+
+                <!-- Zone de chargement dynamique -->
+                <div class="demo-processing hidden" id="studio-processing" style="margin-top: 2rem;">
+                    <div class="spinner"></div>
+                    <p id="processing-step" style="font-weight: 600; color: var(--text-main);">Initialisation du moteur
+                        IA ClipFranceIA...</p>
+                    <div class="progress-bar" style="width: 100%;">
+                        <div class="progress-fill" id="studio-progress"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Galerie des Vidéos Traitées -->
+        <div class="dashboard-card">
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <h3>🎬 Mes Vidéos & Extraits Viraux</h3>
+                <span class="badge viral-badge" id="clip-count-badge">3 clips disponibles</span>
+            </div>
+
+            <div class="clips-grid" id="clips-container">
+                <!-- Clips generated will appear here dynamically -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Cancel Confirmation Modal -->
+    <div id="cancel-modal" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <h2>Êtes-vous sûr(e) ? 😢</h2>
+            <p>Si vous résiliez, vous perdrez l'accès à vos avantages exclusifs (sans filigrane, sous-titres animés) à
+                la fin de votre cycle de facturation. Vous pourrez toujours utiliser le forfait gratuit.</p>
+            <div class="modal-actions">
+                <button class="cta-btn outline-btn" id="keep-sub-btn">Non, garder mon abonnement</button>
+                <button class="cta-btn danger-btn" id="confirm-cancel-btn">Oui, résilier</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 ClipFranceIA. Tous droits réservés.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">💬 Support VIP & Contact : <a
+                    href="mailto:hermes78000@icloud.com"
+                    style="color: var(--primary); text-decoration: underline; font-weight: bold;">hermes78000@icloud.com</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cancelBtn = document.getElementById('cancel-sub-btn');
+            const cancelModal = document.getElementById('cancel-modal');
+            const keepBtn = document.getElementById('keep-sub-btn');
+            const confirmBtn = document.getElementById('confirm-cancel-btn');
+            const successMsg = document.getElementById('cancel-success-msg');
+            const planDetails = document.getElementById('plan-details');
+
+            if (cancelBtn) {
+                cancelBtn.addEventListener('click', () => {
+                    cancelModal.classList.add('active');
+                });
+            }
+
+            if (keepBtn) {
+                keepBtn.addEventListener('click', () => {
+                    cancelModal.classList.remove('active');
+                });
+            }
+
+            if (confirmBtn) {
+                confirmBtn.addEventListener('click', () => {
+                    confirmBtn.textContent = 'Résiliation en cours...';
+                    confirmBtn.style.opacity = '0.7';
+
+                    setTimeout(() => {
+                        cancelModal.classList.remove('active');
+                        cancelBtn.style.display = 'none';
+                        planDetails.innerHTML = `
+                            <p>Forfait actuel : <strong style="color: #ef4444;">Starter (Annulé)</strong></p>
+                            <p>Fin de l'accès : 15 Septembre 2026</p>
+                        `;
+                        successMsg.classList.remove('hidden');
+                    }, 1500);
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
