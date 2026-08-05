@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClipFranceIA | Vos Shorts & Reels Viraux en 1 Clic</title>
+    <meta name="description"
+        content="L'IA numéro 1 pour transformer les podcasts et coachings francophones en clips courts explosifs.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="ClipFranceIA | Vos Shorts & Reels Viraux en 1 Clic">
+    <meta property="og:description"
+        content="L'IA numéro 1 pour transformer les podcasts et coachings francophones en clips courts explosifs.">
+    <meta property="og:image" content="https://clipfranceia.com/og-image.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://clipfranceia.com">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">⚡</span>
+            ClipFrance<span class="gradient-text">IA</span>
+        </div>
+        <div class="nav-links">
+            <a href="#features">Fonctionnalités</a>
+            <a href="#demo">Démo IA</a>
+            <a href="#pricing">Tarifs</a>
+            <a href="mailto:hermes78000@icloud.com" class="contact-link">Contact</a>
+        </div>
+        <a href="#" class="cta-btn secondary-btn auth-trigger" data-tier="Connexion">Se Connecter</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content fade-in">
+                <div class="badge">Spécialisé Créateurs Francophones 🇫🇷</div>
+                <h1 class="title">Transformez vos vidéos longues en <br /><span class="gradient-text">Clips
+                        Viraux</span></h1>
+                <p class="subtitle">L'IA experte conçue pour les podcasteurs, coachs et entrepreneurs. Obtenez les
+                    extraits les plus percutants (30-60s) avec des hooks magnétiques, prêts pour TikTok, Reels et
+                    Shorts.</p>
+                <div class="cta-group">
+                    <a href="#" class="cta-btn primary-btn auth-trigger" data-tier="Pass VIP Annuel (199,99€/an)">Générer mes clips viraux maintenant</a>
+                    <a href="#demo" class="cta-btn outline-btn">Voir la Magie de l'IA</a>
+                </div>
+                <div class="trust-indicators">
+                    <span class="trust-text">🚀 Rejoins les premiers créateurs francophones à tester l'IA</span>
+                </div>
+            </div>
+
+            <div id="demo" class="hero-visual fade-in slide-up">
+                <div class="glass-card interactive-demo">
+                    <div class="mac-buttons">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="demo-upload-area" id="demo-upload">
+                        <div class="upload-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Uploadez une vidéo test</h3>
+                        <p>Glissez-déposez ou collez un lien YouTube</p>
+                        <button class="cta-btn secondary-btn small-btn" id="start-demo-btn">Simuler l'IA</button>
+                    </div>
+                    <div class="demo-processing hidden" id="demo-processing">
+                        <div class="spinner"></div>
+                        <p>L'IA analyse les hooks...</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="demo-progress"></div>
+                        </div>
+                    </div>
+                    <div class="demo-result hidden" id="demo-result">
+                        <div class="result-video-mockup">
+                            <video autoplay loop muted playsinline class="real-demo-video">
+                                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                            </video>
+                            <div class="captions-mockup">Ne baissez jamais les bras ! 💪</div>
+                        </div>
+                        <div class="result-stats">
+                            <span class="badge viral-badge">🔥 Potentiel Viral : 98%</span>
+                        </div>
+                        <button class="cta-btn outline-btn small-btn" id="reset-demo-btn">Essayer une autre</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="section-header fade-in">
+                <h2>L'IA qui pense comme un <span class="gradient-text">Monteur Viral</span></h2>
+                <p>Nos algorithmes sont entraînés spécifiquement sur les codes des algorithmes TikTok/Reels pour
+                    maximiser la rétention.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🎣</div>
+                    <h3>Hooks Magnétiques</h3>
+                    <p>Détection automatique des phrases choc dans les 3 premières secondes (questions, affirmations,
+                        chiffres surprenants) pour captiver immédiatement l'audience.</p>
+                </div>
+                <div class="feature-card fade-in delay-1">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Compréhension Contextuelle</h3>
+                    <p>L'IA s'assure que chaque extrait sélectionné contient une idée complète et compréhensible seule,
+                        sans avoir besoin du contexte complet de la vidéo.</p>
+                </div>
+                <div class="feature-card fade-in delay-2">
+                    <div class="feature-icon">❤️‍🔥</div>
+                    <h3>Score Émotion & Valeur</h3>
+                    <p>Analyse de la charge émotionnelle (rire, surprise) et de la valeur pratique (conseil actionnable)
+                        pour garantir des partages massifs.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Rythme Parfait</h3>
+                    <p>Suppression automatique des hésitations (euh, blancs) pour maintenir un rythme soutenu
+                        indispensable sur les formats courts.</p>
+                </div>
+                <div class="feature-card fade-in delay-1">
+                    <div class="feature-icon">🇫🇷</div>
+                    <h3>100% Francophone</h3>
+                    <p>Modèle affiné sur les expressions, l'humour et les références culturelles du marché francophone
+                        (France, Québec, Suisse, Belgique).</p>
+                </div>
+                <div class="feature-card fade-in delay-2">
+                    <div class="feature-icon">✍️</div>
+                    <h3>Légendes & Hashtags Prêts</h3>
+                    <p>Génération de captions engageantes et de hashtags optimisés pour chaque clip extrait.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <div class="section-header fade-in">
+                <h2>Des tarifs simples, <span class="gradient-text">sans piège</span></h2>
+                <p>Pas de crédits qui expirent. Choisissez nos forfaits mensuels ou l'abonnement annuel à 199,99€/an
+                    avec minutes illimitées.</p>
+            </div>
+
+            <!-- Toggle Mensuel / Annuel -->
+            <div class="pricing-toggle-container fade-in">
+                <span class="toggle-label active" id="toggle-monthly">Mensuel</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="pricing-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label" id="toggle-yearly">
+                    Annuel <span class="discount-badge">Minutes Illimitées • 199,99€ / an</span>
+                </span>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Gratuit -->
+                <div class="pricing-card fade-in">
+                    <h3 class="tier-name">Gratuit</h3>
+                    <div class="tier-price">0€</div>
+                    <p class="tier-desc">Pour tester la puissance de notre IA et générer vos premiers buzz.</p>
+                    <ul class="pricing-features">
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> 15 minutes d'essai</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Utilisable 1 seule fois</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Filigrane sur les clips</li>
+                    </ul>
+                    <a href="#" class="cta-btn outline-btn auth-trigger" data-tier="Gratuit">Tester Gratuitement</a>
+                </div>
+
+                <!-- Starter -->
+                <div class="pricing-card fade-in delay-1">
+                    <h3 class="tier-name">Starter</h3>
+                    <div class="tier-price">9€<span>/mois</span></div>
+                    <p class="tier-desc">L'offre idéale pour les créateurs solo et petits podcasteurs.</p>
+                    <ul class="pricing-features">
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> 300 min / mois</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> <b>Sans filigrane</b></li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Sous-titres animés</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Pas d'expiration des crédits</li>
+                    </ul>
+                    <a href="#" class="cta-btn outline-btn auth-trigger" data-tier="Starter">Commencer à 9€</a>
+                </div>
+
+                <!-- Pro -->
+                <div class="pricing-card fade-in delay-2">
+                    <h3 class="tier-name">Pro</h3>
+                    <div class="tier-price">19€<span>/mois</span></div>
+                    <p class="tier-desc">Pour les créateurs très actifs et les agences en forte croissance.</p>
+                    <ul class="pricing-features">
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> 800 min / mois</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> <b>Sans filigrane</b> & Sous-titres animés</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Export prioritaire 4K</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Multi-formats (TikTok, Insta, Shorts)</li>
+                    </ul>
+                    <a href="#" class="cta-btn outline-btn auth-trigger" data-tier="Pro">Passer Pro (19€)</a>
+                </div>
+
+                <!-- Pass VIP Annuel (199,99€ / an - MINUTES ILLIMITÉES) -->
+                <div class="pricing-card popular VIP-card fade-in delay-3" id="annual-card">
+                    <div class="popular-badge">OFFRE ANNUELLE EXCLUSIVE</div>
+                    <h3 class="tier-name">Pass VIP Annuel</h3>
+                    <div class="tier-price highlight-price">199,99€<span>/an</span></div>
+                    <p class="tier-subtext">🔥 <b>MINUTES ILLIMITÉES</b> (Seul forfait avec accès illimité !)</p>
+                    <p class="tier-desc">L'abonnement annuel ultime sans aucune limite de temps de génération.</p>
+                    <ul class="pricing-features">
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> <b style="color: #f472b6;">MINUTES ILLIMITÉES toute l'année</b></li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> <b>Tous les modèles IA Premium</b></li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Export ultra-prioritaire 4K 60fps</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Support prioritaire VIP 7j/7</li>
+                        <li><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg> Licence commerciale complète</li>
+                    </ul>
+                    <a href="#" class="cta-btn primary-btn auth-trigger"
+                        data-tier="Pass VIP Annuel Illimité (199,99€/an)">S'abonner à 199,99€ / an</a>
+                </div>
+            </div>
+
+            <div class="agency-note fade-in">
+                <h3>Vous êtes une agence Social Media ?</h3>
+                <p>Notre offre multi-clients arrive très bientôt. Soyez les premiers informés.</p>
+                <form class="agency-form" id="agency-form">
+                    <input type="email" placeholder="votre@email.com" required>
+                    <button type="submit" class="cta-btn primary-btn">M'avertir au lancement</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section fade-in">
+            <div class="section-header">
+                <h2>Questions <span class="gradient-text">Fréquentes</span></h2>
+                <p>Tout ce que vous devez savoir sur ClipFranceIA.</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h3 class="faq-question">Quels formats vidéo sont supportés ? <span class="faq-toggle">+</span></h3>
+                    <div class="faq-answer">
+                        <p>Nous supportons les formats MP4, MOV, et les liens YouTube directs. L'IA se charge du reste.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Est-ce que mes données sont stockées ? <span class="faq-toggle">+</span>
+                    </h3>
+                    <div class="faq-answer">
+                        <p>Vos vidéos originales sont supprimées de nos serveurs 7 jours après traitement. Nous
+                            respectons strictement la confidentialité de votre contenu (conforme RGPD).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Puis-je annuler mon abonnement ? <span class="faq-toggle">+</span></h3>
+                    <div class="faq-answer">
+                        <p>Oui, votre abonnement est sans engagement. Vous pouvez l'annuler à tout moment en un clic
+                            depuis votre espace personnel.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Quel est le délai de traitement ? <span class="faq-toggle">+</span></h3>
+                    <div class="faq-answer">
+                        <p>En moyenne, il faut compter 10 à 15 minutes pour traiter une vidéo de 1 heure. Vous recevrez
+                            un email dès que vos clips seront prêts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section fade-in"
+            style="max-width: 700px; margin: 4rem auto; text-align: center; padding: 0 5%;">
+            <div class="glass-card"
+                style="padding: 2.5rem; border-radius: 24px; border: 1.5px solid var(--primary); background: linear-gradient(180deg, rgba(139, 92, 246, 0.1) 0%, rgba(0,0,0,0) 100%);">
+                <h3 style="font-size: 1.8rem; margin-bottom: 0.8rem;">📩 Besoin d'aide ou une question ?</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Contactez directement notre support VIP et
+                    nous vous répondrons sous 24h.</p>
+                <a href="mailto:hermes78000@icloud.com" class="cta-btn primary-btn"
+                    style="display: inline-flex; align-items: center; gap: 8px;">
+                    ✉️ Me contacter : hermes78000@icloud.com
+                </a>
+            </div>
+        </section>
+
+        <section class="cta-section fade-in">
+            <div class="glass-banner">
+                <h2>Prêt à inonder les réseaux avec votre contenu ?</h2>
+                <p>Uploadez votre premier podcast, on vous offre 3 extraits viraux gratuits.</p>
+                <a href="#" class="cta-btn primary-btn large-btn auth-trigger" data-tier="Inscription">Générer mes clips
+                    viraux maintenant</a>
+            </div>
+        </section>
+    </main>
+
+    <div id="auth-modal" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <button class="close-modal">&times;</button>
+            <h2 id="modal-title">Créer un compte</h2>
+            <p id="modal-subtitle">Rejoignez ClipFranceIA dès aujourd'hui.</p>
+            <form id="auth-form" class="auth-form">
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="votre@email.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="cta-btn primary-btn full-width" id="submit-btn">Continuer</button>
+                <div class="auth-switch">
+                    <span id="auth-switch-text">Déjà un compte ?</span>
+                    <a href="#" id="auth-switch-link">Se connecter</a>
+                </div>
+            </form>
+            <div id="success-message" class="success-message hidden">
+                <div class="success-icon">✓</div>
+                <h3>Super !</h3>
+                <p>Accès autorisé. Vous allez être redirigé vers l'application...</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">⚡</span>
+                ClipFrance<span>IA</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">Mentions légales</a>
+                <a href="#">CGV</a>
+                <a href="#">Politique de confidentialité</a>
+                <a href="mailto:hermes78000@icloud.com" style="color: var(--primary); font-weight: bold;">Contact :
+                    hermes78000@icloud.com</a>
+            </div>
+            <p>© 2026 ClipFranceIA. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
