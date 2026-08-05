@@ -1,0 +1,20 @@
+@echo off
+echo ===================================================
+echo 🚀 Envoi automatique de ClipFranceIA vers GitHub...
+echo ===================================================
+cd /d "C:\Users\herme\ClipFranceIA"
+
+git init
+git add .
+git commit -m "fix: Resolution du deploiement Vercel avec vercel.json et build statique valide"
+git branch -M main
+git remote remove origin 2>nul
+git remote add origin https://github.com/LE7-crypto/saas-premier-.git
+git push -u origin main
+
+echo.
+echo ===================================================
+echo 🎉 Succes ! Votre code est a jour sur GitHub :
+echo https://github.com/LE7-crypto/saas-premier-
+echo ===================================================
+pause
